@@ -1,0 +1,14 @@
+.slider-container{
+    position: relative;
+    overflow: hidden;
+}
+.slider{
+    display: flex;
+    transition: transform 0.5s;
+}
+img{
+    width: 1000px;
+    align-items: center;
+    
+    
+}
